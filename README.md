@@ -1,4 +1,4 @@
-# Hi, I'm Atul Mishra 👋
+# Hi, I'm Pintu Mishra 👋
 
 **Senior Backend Engineer and Technical Lead** in New Delhi. I build fintech, SaaS, HRMS and CRM platforms with **Node.js, PHP (Laravel) and AWS**, and I lead a team of 6+ engineers at Pantheon Digitals.
 
